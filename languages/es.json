@@ -1,0 +1,17 @@
+{
+    "profile": {
+        "rol": "Desarrollador Front-end",
+        "description": "Mas de 9 años de experiencia en desarrollo web. Apasionado de las nuevas tecnologias y en especial del ecosistema de CSS y JavaScript. <br> Mi proposito es trasladar mi pasion por enseñar tecnologias web a todos aquellos que quieren iniciarse en este campo de una forma actualizada, con buenas practicas y desde cero."
+    },
+    "experience": {
+        "first-job-title": "Desarrollador Back-end",
+        "first-job-dates": "Enero 1995 - Enero 2000",
+        "first-job-description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+        "second-job-title": "Desarrollador Front-end",
+        "second-job-dates": "Febrero 2000 - Marzo 2005",
+        "second-job-description": "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
+        "last-job-title": "Desarrollador Front-end",
+        "last-job-dates": "Febrero 2017 - Actualmente",
+        "last-job-description": "Lorem ipsum dolor sit amet consectetur adipisicing elit."
+    }
+}
